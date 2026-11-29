@@ -137,7 +137,7 @@ A browser-based cyberpunk platformer, built with **Vignesh S**. Our winning subm
 
 ## My toolbox
 
-<img src="assets/toolbox.svg" width="100%" alt="Languages: Python, C, JavaScript, TypeScript, SQL, HTML and CSS. Web: Node.js, Express, React, Next.js. Data and tools: PostgreSQL, Redis, SQLite, Prisma, Selenium and Git." />
+<img src="assets/toolbox.svg" width="100%" alt="Languages: Python, C, JavaScript, TypeScript, and SQL. Web: Node.js, Express, React, Next.js, HTML/CSS, and Canvas. Data: PostgreSQL, MySQL, SQLite, Redis, and Prisma. Dev tools: Git, Docker, GitHub Actions, pytest, Selenium, and PyPI. ML and vision: scikit-learn, Gradio, computer vision, and CNNs." />
 
 | Where I use it | Tools and concepts |
 | :--- | :--- |

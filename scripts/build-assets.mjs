@@ -43,10 +43,28 @@ function project(n,title,sub,kind,color) {
 }
 
 function toolbox() {
-  let b=label(34,37,'TOOLS I REACH FOR');
-  const rows=[['LANGUAGES',['Python','C','JavaScript','TypeScript','SQL','HTML / CSS'],C.cyan],['WEB',['Node.js','Express','React','Next.js','Canvas'],C.violet],['DATA + TOOLS',['PostgreSQL','Redis','SQLite','Prisma','Selenium','Git'],C.pink]];
-  rows.forEach(([name,items,color],i)=>{let x=220,y=63+i*57;b+=text(34,y+21,name,12,C.muted,'letter-spacing="1.3" class="mono"');items.forEach(t=>{const w=t.length*8+30;b+=pill(x,y,t,color,w);x+=w+9;});});
-  return svg(1200,247,b,'Languages, web frameworks, databases, and development tools used in my projects');
+  const rows = [
+    ['LANGUAGES', ['Python', 'C', 'JavaScript', 'TypeScript', 'SQL'], C.cyan],
+    ['WEB', ['Node.js', 'Express', 'React', 'Next.js', 'HTML/CSS', 'Canvas'], C.violet],
+    ['DATA', ['PostgreSQL', 'MySQL', 'SQLite', 'Redis', 'Prisma'], C.pink],
+    ['DEV TOOLS', ['Git', 'Docker', 'GitHub Actions', 'pytest', 'Selenium', 'PyPI'], C.cyan],
+    ['ML & VISION', ['scikit-learn', 'Gradio', 'Computer vision', 'CNNs'], C.violet],
+  ];
+  const rowSpacing = 57;
+  let body = label(34, 37, 'TOOLS I REACH FOR');
+
+  rows.forEach(([name, items, color], index) => {
+    const y = 63 + index * rowSpacing;
+    let x = 220;
+    body += text(34, y + 21, name, 12, C.muted, 'letter-spacing="1.3" class="mono"');
+    for (const item of items) {
+      const width = item.length * 8 + 30;
+      body += pill(x, y, item, color, width);
+      x += width + 9;
+    }
+  });
+
+  return svg(1200, 76 + rows.length * rowSpacing, body, 'Tools I reach for: languages, web, data, dev tools, and ML and vision');
 }
 
 async function get(url,isJson=true) {
