@@ -141,12 +141,14 @@ A browser-based cyberpunk platformer, built with **Vignesh S**. Our winning subm
 
 | Where I use it | Tools and concepts |
 | :--- | :--- |
-| **Automation & utilities** | Python, Selenium, CSV/JSON processing, command-line interfaces |
-| **Backend development** | Node.js, Express, REST APIs, authentication, validation, job queues |
-| **Data & persistence** | PostgreSQL, MySQL, SQLite, Redis, Prisma |
-| **Web & interactive work** | JavaScript, TypeScript, React, Next.js, HTML/CSS, Canvas |
-| **Development workflow** | Git, GitHub, tests, CI, package builds, documentation |
-| **Currently exploring** | Machine learning, computer vision, cybersecurity, and stronger CS fundamentals |
+| **Automation & utilities** | Python CLIs, browser and HTTP automation, and CSV/JSON processing. |
+| **Backend development** | Node.js, Express, REST APIs, Postman, authentication, validation, and job queues with BullMQ. |
+| **Data & persistence** | PostgreSQL, MySQL, SQLite, Redis, and Prisma. |
+| **Web & interactive work** | JavaScript, TypeScript, React, Next.js, HTML/CSS, and Canvas. |
+| **Development workflow** | Git, GitLab, Docker, GitHub Actions, pytest, Ruff, Python packaging (pip and PyPI), and documentation. |
+| **Applied ML & computer vision** | scikit-learn, Gradio, and computer vision. Used CNNs to detect deforestation in Sentinel-2 satellite imagery. |
+| **Agentic AI** | Agent orchestration, prompt, context, and harness engineering with OpenBot, OpenRouter, Codex, and Antigravity. |
+| **Foundations & current learning** | Computer networking and cybersecurity fundamentals. Currently exploring Kubernetes, container orchestration, and virtual machines. |
 
 ## Beyond the repositories
 
